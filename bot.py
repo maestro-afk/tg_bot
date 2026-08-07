@@ -16,7 +16,7 @@ dp = Dispatcher()
 @dp.message(CommandStart())
 async def command_start_handler(message: Message) -> None:
     # Отвечает на команду /start
-    await message.answer(f"Привет, {html.bold(message.from_user.full_name)}! Бот запущен и готовек работе.")
+    await message.answer(f"Привет, {html.bold(message.from_user.full_name)}! Бот запущен и готов к работе.")
 
 
 @dp.message()
